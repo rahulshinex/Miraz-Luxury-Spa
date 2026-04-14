@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 330 85% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 60% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 330 85% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 330 85% 52%;
+
+    --radius: 0.5rem;
+
+    --spa-pink: 330 85% 52%;
+    --spa-green: 140 70% 40%;
+    --spa-dark: 220 60% 15%;
+    --spa-gray: 0 0% 96%;
+    --spa-gold: 40 70% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .spa-section-title {
+    @apply text-3xl md:text-4xl font-heading font-bold text-foreground;
+  }
+
+  .spa-section-title-accent {
+    @apply text-primary;
+  }
+
+  .spa-btn-primary {
+    @apply bg-primary text-primary-foreground px-8 py-3 rounded-full font-body font-bold text-sm uppercase tracking-wider hover:opacity-90 transition-opacity;
+  }
+
+  .spa-btn-secondary {
+    @apply bg-secondary text-secondary-foreground px-8 py-3 rounded-full font-body font-bold text-sm uppercase tracking-wider hover:opacity-90 transition-opacity;
+  }
+
+  .spa-card {
+    @apply bg-card rounded-lg shadow-md overflow-hidden;
+  }
+
+  .spa-icon-circle {
+    @apply w-20 h-20 rounded-full bg-primary flex items-center justify-center text-primary-foreground;
+  }
+
+  .spa-topbar {
+    @apply bg-secondary text-secondary-foreground;
+  }
+
+  .spa-service-badge {
+    @apply bg-secondary text-secondary-foreground px-6 py-2 font-heading font-bold text-lg uppercase tracking-wide;
+  }
+}
